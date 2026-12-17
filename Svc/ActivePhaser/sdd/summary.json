@@ -1,21 +1,27 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
-  "tier": "bronze",
+  "tier": "gold",
   "has_sdd": true,
   "sections": 8,
-  "filled_sections": 1,
-  "prose_words": 127,
+  "filled_sections": 8,
   "placeholder_hits": 0,
   "table_kinds": [
+    "events",
     "ports"
   ],
   "declared_kinds": [
     "events",
     "ports"
+  ],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/ActivePhaser/docs/sdd/",
   "doxygen": [

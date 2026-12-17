@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
   "tier": "gold",
   "has_sdd": true,
   "sections": 6,
-  "filled_sections": 4,
-  "prose_words": 370,
+  "filled_sections": 6,
   "placeholder_hits": 0,
   "table_kinds": [
     "ports"
@@ -17,6 +16,15 @@
     "events",
     "parameters",
     "ports"
+  ],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "events table",
+    "parameters table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/Ccsds/CcsdsSdlsFramer/docs/sdd/",
   "doxygen": [

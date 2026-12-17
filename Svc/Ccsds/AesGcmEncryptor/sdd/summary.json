@@ -1,20 +1,28 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
   "tier": "gold",
   "has_sdd": true,
   "sections": 7,
-  "filled_sections": 5,
-  "prose_words": 688,
+  "filled_sections": 7,
   "placeholder_hits": 0,
   "table_kinds": [
     "ports"
   ],
   "declared_kinds": [
-    "events"
+    "events",
+    "ports"
+  ],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "events table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/Ccsds/AesGcmEncryptor/docs/sdd/",
   "doxygen": [

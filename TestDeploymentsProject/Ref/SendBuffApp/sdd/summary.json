@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
-  "tier": "bronze",
+  "tier": "silver",
   "has_sdd": true,
   "sections": 9,
-  "filled_sections": 0,
-  "prose_words": 31,
+  "filled_sections": 6,
   "placeholder_hits": 0,
   "table_kinds": [],
   "declared_kinds": [
@@ -17,6 +16,18 @@
     "parameters",
     "ports",
     "telemetry"
+  ],
+  "missing": [
+    "ports table",
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "commands table",
+    "telemetry table",
+    "events table",
+    "parameters table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/TestDeploymentsProject/Ref/SendBuffApp/docs/sdd/",
   "doxygen": [

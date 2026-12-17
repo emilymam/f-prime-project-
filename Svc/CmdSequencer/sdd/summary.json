@@ -1,15 +1,14 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
-  "tier": "gold",
+  "tier": "silver",
   "has_sdd": true,
   "sections": 37,
-  "filled_sections": 18,
-  "prose_words": 1558,
-  "placeholder_hits": 2,
+  "filled_sections": 35,
+  "placeholder_hits": 1,
   "table_kinds": [
     "data_products",
     "ports"
@@ -19,6 +18,17 @@
     "events",
     "ports",
     "telemetry"
+  ],
+  "missing": [
+    "design section",
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "commands table",
+    "telemetry table",
+    "events table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/CmdSequencer/docs/sdd/",
   "doxygen": [

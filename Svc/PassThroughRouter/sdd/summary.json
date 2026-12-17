@@ -1,18 +1,27 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
-  "tier": "bronze",
+  "tier": "silver",
   "has_sdd": true,
   "sections": 2,
-  "filled_sections": 0,
-  "prose_words": 6,
+  "filled_sections": 2,
   "placeholder_hits": 0,
-  "table_kinds": [],
+  "table_kinds": [
+    "ports"
+  ],
   "declared_kinds": [
     "ports"
+  ],
+  "missing": [
+    "design section",
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/PassThroughRouter/docs/sdd/",
   "doxygen": [

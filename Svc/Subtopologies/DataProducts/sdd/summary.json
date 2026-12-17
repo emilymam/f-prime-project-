@@ -1,19 +1,25 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
-  "tier": "bronze",
+  "tier": "gold",
   "has_sdd": true,
   "sections": 11,
-  "filled_sections": 4,
-  "prose_words": 356,
+  "filled_sections": 11,
   "placeholder_hits": 0,
   "table_kinds": [
     "ports"
   ],
   "declared_kinds": [],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "idiosyncrasies table"
+  ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/Subtopologies/DataProducts/docs/sdd/",
   "doxygen": []
 }

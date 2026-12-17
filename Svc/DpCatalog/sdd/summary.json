@@ -1,24 +1,33 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:22:39Z",
+  "generated_at": "2026-12-17T01:39:34Z",
   "ref": "main",
   "commit": "179159ce0ccd7abbe7b5497349058cab04884418",
   "tier": "gold",
   "has_sdd": true,
   "sections": 18,
-  "filled_sections": 9,
-  "prose_words": 693,
+  "filled_sections": 18,
   "placeholder_hits": 0,
   "table_kinds": [
     "commands",
-    "parameters"
+    "parameters",
+    "ports"
   ],
   "declared_kinds": [
     "commands",
     "events",
     "ports",
     "telemetry"
+  ],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "telemetry table",
+    "events table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/main/Svc/DpCatalog/docs/sdd/",
   "doxygen": [
